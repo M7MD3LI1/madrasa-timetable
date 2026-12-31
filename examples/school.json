@@ -1,0 +1,185 @@
+{
+    "classes": [
+        {
+            "id": "1A",
+            "name": "First preparatory A",
+            "requirements": {
+                "arabic": 5,
+                "english": 4,
+                "math": 5,
+                "science": 4,
+                "social_studies": 2
+            },
+            "size": 32
+        },
+        {
+            "id": "1B",
+            "name": "First preparatory B",
+            "requirements": {
+                "arabic": 5,
+                "english": 4,
+                "math": 5,
+                "science": 4,
+                "social_studies": 2
+            },
+            "size": 30
+        },
+        {
+            "id": "2A",
+            "name": "Second preparatory A",
+            "requirements": {
+                "arabic": 5,
+                "english": 4,
+                "math": 5,
+                "science": 4,
+                "social_studies": 2
+            },
+            "size": 28
+        }
+    ],
+    "days": [
+        "Sunday",
+        "Monday",
+        "Tuesday",
+        "Wednesday",
+        "Thursday"
+    ],
+    "max_same_subject_per_day": 2,
+    "periods_per_day": 6,
+    "rooms": [
+        {
+            "capacity": 40,
+            "id": "room-1",
+            "name": "Classroom 1",
+            "subjects": [
+                "math",
+                "arabic",
+                "english",
+                "social_studies"
+            ]
+        },
+        {
+            "capacity": 40,
+            "id": "room-2",
+            "name": "Classroom 2",
+            "subjects": [
+                "math",
+                "arabic",
+                "english",
+                "social_studies"
+            ]
+        },
+        {
+            "capacity": 36,
+            "id": "room-3",
+            "name": "Classroom 3",
+            "subjects": [
+                "math",
+                "arabic",
+                "english",
+                "social_studies"
+            ]
+        },
+        {
+            "capacity": 36,
+            "id": "lab-1",
+            "name": "Science lab",
+            "subjects": [
+                "science"
+            ]
+        }
+    ],
+    "teachers": [
+        {
+            "id": "t-math-1",
+            "max_periods_per_day": 4,
+            "name": "Hossam Adel",
+            "subjects": [
+                "math"
+            ],
+            "unavailable": [
+                [
+                    "Thursday",
+                    5
+                ],
+                [
+                    "Thursday",
+                    6
+                ]
+            ]
+        },
+        {
+            "id": "t-math-2",
+            "max_periods_per_day": 4,
+            "name": "Rania Samir",
+            "subjects": [
+                "math"
+            ],
+            "unavailable": []
+        },
+        {
+            "id": "t-arabic-1",
+            "max_periods_per_day": 4,
+            "name": "Mahmoud Fathy",
+            "subjects": [
+                "arabic"
+            ],
+            "unavailable": [
+                [
+                    "Sunday",
+                    1
+                ]
+            ]
+        },
+        {
+            "id": "t-arabic-2",
+            "max_periods_per_day": 4,
+            "name": "Nourhan Ali",
+            "subjects": [
+                "arabic"
+            ],
+            "unavailable": []
+        },
+        {
+            "id": "t-english-1",
+            "max_periods_per_day": 4,
+            "name": "Dina Khaled",
+            "subjects": [
+                "english"
+            ],
+            "unavailable": [
+                [
+                    "Tuesday",
+                    6
+                ]
+            ]
+        },
+        {
+            "id": "t-science-1",
+            "max_periods_per_day": 4,
+            "name": "Karim Nabil",
+            "subjects": [
+                "science"
+            ],
+            "unavailable": []
+        },
+        {
+            "id": "t-social-1",
+            "max_periods_per_day": 3,
+            "name": "Heba Mostafa",
+            "subjects": [
+                "social_studies"
+            ],
+            "unavailable": [
+                [
+                    "Monday",
+                    1
+                ],
+                [
+                    "Monday",
+                    2
+                ]
+            ]
+        }
+    ]
+}
